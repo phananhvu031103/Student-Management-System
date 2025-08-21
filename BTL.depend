@@ -1,0 +1,147 @@
+# depslib dependency file v1.0
+1746671244 source:d:\advancec_cpp\btl\club.cpp
+	"Club.h"
+
+1746673019 d:\advancec_cpp\btl\club.h
+	<string>
+
+1746676283 source:d:\advancec_cpp\btl\creditscore.cpp
+	"CreditScore.h"
+	<iostream>
+	<stdexcept>
+
+1746861626 d:\advancec_cpp\btl\creditscore.h
+	<string>
+	<ctime>
+
+1746671429 source:d:\advancec_cpp\btl\lab.cpp
+	"Lab.h"
+
+1746671359 d:\advancec_cpp\btl\lab.h
+	<string>
+
+1746676237 source:d:\advancec_cpp\btl\main.cpp
+	"StudentManager.h"
+	<iostream>
+	<limits>
+
+1746674277 d:\advancec_cpp\btl\studentmanager.h
+	<string>
+	<vector>
+	"Student.h"
+	"Club.h"
+	"Lab.h"
+
+1746673014 d:\advancec_cpp\btl\student.h
+	<string>
+	<vector>
+	"CreditScore.h"
+
+1746674198 source:d:\advancec_cpp\btl\postgraduatestudent.cpp
+	"PostgraduateStudent.h"
+	<iostream>
+
+1746674108 d:\advancec_cpp\btl\postgraduatestudent.h
+	"Student.h"
+
+1746673190 source:d:\advancec_cpp\btl\student.cpp
+	"Student.h"
+	"Club.h"
+	"Lab.h"
+	<iostream>
+	<sstream>
+
+1746674033 source:d:\advancec_cpp\btl\undergraduatestudent.cpp
+	"UndergraduateStudent.h"
+	<iostream>
+
+1746673910 d:\advancec_cpp\btl\undergraduatestudent.h
+	"Student.h"
+
+1746671244 source:d:\advancec_cpp\btl_ktlt\club.cpp
+	"Club.h"
+
+1746862654 d:\advancec_cpp\btl_ktlt\club.h
+	<string>
+
+1746861827 source:d:\advancec_cpp\btl_ktlt\creditscore.cpp
+	"CreditScore.h"
+	<iostream>
+	<stdexcept>
+
+1746861626 d:\advancec_cpp\btl_ktlt\creditscore.h
+	<string>
+	<ctime>
+
+1746671429 source:d:\advancec_cpp\btl_ktlt\lab.cpp
+	"Lab.h"
+
+1746862658 d:\advancec_cpp\btl_ktlt\lab.h
+	<string>
+
+1746674198 source:d:\advancec_cpp\btl_ktlt\postgraduatestudent.cpp
+	"PostgraduateStudent.h"
+	<iostream>
+
+1747110147 d:\advancec_cpp\btl_ktlt\postgraduatestudent.h
+	"Student.h"
+
+1747108701 d:\advancec_cpp\btl_ktlt\student.h
+	<string>
+	<vector>
+	"CreditScore.h"
+
+1746674033 source:d:\advancec_cpp\btl_ktlt\undergraduatestudent.cpp
+	"UndergraduateStudent.h"
+	<iostream>
+
+1747110145 d:\advancec_cpp\btl_ktlt\undergraduatestudent.h
+	"Student.h"
+
+1747108576 source:d:\advancec_cpp\btl_ktlt\main.cpp
+	"StudentManager.h"
+	"UserManager.h"
+	<iostream>
+	<limits>
+
+1746674277 d:\advancec_cpp\btl_ktlt\studentmanager.h
+	<string>
+	<vector>
+	"Student.h"
+	"Club.h"
+	"Lab.h"
+
+1747108652 d:\advancec_cpp\btl_ktlt\usermanager.h
+	<string>
+	<vector>
+	"User.h"
+
+1747108674 d:\advancec_cpp\btl_ktlt\user.h
+	<string>
+
+1747068743 source:d:\advancec_cpp\btl_ktlt\student.cpp
+	"Student.h"
+	"Club.h"
+	"Lab.h"
+	<iostream>
+	<sstream>
+
+1747068799 source:d:\advancec_cpp\btl_ktlt\studentmanager.cpp
+	"StudentManager.h"
+	"UndergraduateStudent.h"
+	"PostgraduateStudent.h"
+	<iostream>
+	<fstream>
+	<algorithm>
+	<iomanip>
+	<limits>
+
+1747108665 source:d:\advancec_cpp\btl_ktlt\user.cpp
+	"User.h"
+
+1747108637 source:d:\advancec_cpp\btl_ktlt\usermanager.cpp
+	"UserManager.h"
+	<iostream>
+	<fstream>
+	<algorithm>
+
